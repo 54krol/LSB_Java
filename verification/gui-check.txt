@@ -1,0 +1,18 @@
+Linux amd64, OpenJDK 21.0.13, JavaFX 21.0.2, виртуальный экран Monocle.
+Файловые пути передавались контроллеру программно.
+
+java --module-path build/install/lsb-bmp/lib --add-modules lsb.bmp -jar build/libs/lsb-bmp.jar
+19:45:27 INFO  LsbBmpApplication - Приложение запущено
+
+JVM разрешила модуль lsb.bmp и его зависимости javafx.controls и javafx.swing.
+Проверка интерфейса подтвердила имя модуля javafx.graphics.
+
+PASS N1: missing input message
+PASS N2: invalid signature rejected, current input preserved
+PASS P1: both previews and saved BMP verified
+PASS P2: 23-byte message recovered from saved BMP
+PASS N4: cancelled overwrite, file unchanged
+PASS N3: 147 bytes rejected, output absent
+PASS N5: write error shown, retry successful
+
+Входной файл Н3 — samples/20x20.bmp.
