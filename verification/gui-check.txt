@@ -1,9 +1,0 @@
-PASS N1: missing input message
-PASS N2: invalid signature rejected, current input preserved
-PASS P1: both previews and saved BMP verified
-PASS P2: 23-byte message recovered from saved BMP
-PASS N4: cancelled overwrite, file unchanged
-PASS N3: 147 bytes rejected, output absent
-PASS N5: write error shown, retry successful
-
-Входной файл Н3 — samples/20x20.bmp.
